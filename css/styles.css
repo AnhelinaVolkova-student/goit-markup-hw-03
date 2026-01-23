@@ -29,7 +29,6 @@ img {
     padding-right: 15px;
     margin-left: auto;
     margin-right: auto;
-    min-height: 100vh;
 }
 
 main {
@@ -60,16 +59,16 @@ main {
 }
 
 /*Header*/
-header{
+header .container{
     display: flex;
     border-bottom: 1px solid #E7E9FC;
-    padding-top: 24px;
-    padding-bottom: 25.5px;
+    padding: 0px;
 }
 
 .logo--header {
     color: #2E2F42;
     margin-right: 76px;
+    padding: 24px 0;
 }
 
 .navigation{
@@ -94,6 +93,7 @@ header{
     letter-spacing: 0.02em;
     text-decoration: none;
     display: block;
+    padding: 24px 0;
 }
 
 .navigation-link:hover {
@@ -127,6 +127,7 @@ header{
     text-decoration: none;
     white-space: nowrap;
     display: block;
+    padding: 24px 0;
 }
 
 .nav-address-link:hover{
@@ -140,19 +141,18 @@ header{
 /*Main page*/
 .section:first-of-type{
     background-color: #2E2F42;
+    padding: 188px 0;
+    text-align: center;
 }
 
 .main-page-title{
     color: #FFFFFF;
     font-size: 56px;
     font-weight: 700;
-    text-align: center;
     line-height: 1.07;
     letter-spacing: 0.02em;
-    margin-bottom: 48px;
-    margin-top: 68px;
-    margin-left: 316px;
-    margin-right: 316px;
+    margin: 0 auto 48px;
+    max-width: 496px;
 }
 
 .main-page-button{
@@ -166,8 +166,6 @@ header{
     font-weight: 500;
     border-radius: 4px;
     padding: 16px 32px;
-    margin-left: 480px;
-    margin-bottom: 68px;
     border: 0px;
 }
 
@@ -228,6 +226,7 @@ header{
     line-height: 1.11;
     letter-spacing: 0.02em;
     text-align: center;
+    margin-bottom: 72px;
 }
 
 .our-team-list{

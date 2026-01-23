@@ -26,8 +26,8 @@
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <div class="container">
-      <header>
+    <header>
+      <div class="container">
         <a class="logo logo--header" href="./index.html">
           <span class="logo-accent">Web</span>Studio</a
         >
@@ -36,7 +36,9 @@
             <li>
               <a class="navigation-link-studio" href="./index.html">Studio</a>
             </li>
-            <li><a class="navigation-link" href="#Portfolio">Portfolio</a></li>
+            <li>
+              <a class="navigation-link" href="#Portfolio">Portfolio</a>
+            </li>
             <li><a class="navigation-link" href="#Contacts">Contacts</a></li>
           </ul>
         </nav>
@@ -54,14 +56,19 @@
             </li>
           </ul>
         </address>
-      </header>
-      <main>
-        <section class="section">
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
           <h1 class="main-page-title">Effective Solutions for Your Business</h1>
           <button class="main-page-button" type="button">Order Service</button>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section">
+        <div class="container">
           <h2 class="visually-hidden">Our Features</h2>
           <ul class="our-features-list">
             <li class="our-features-item">
@@ -93,9 +100,11 @@
               </p>
             </li>
           </ul>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section">
+        <div class="container">
           <h2 class="our-team-title">Our Team</h2>
           <ul class="our-team-list">
             <li class="our-team-element">
@@ -106,8 +115,10 @@
                 height="260"
                 alt="Foto Mark Guerrero"
               />
-              <h3 class="our-team-name">Mark Guerrero</h3>
-              <p class="our-team-text">Product Designer</p>
+              <div class="our-features-block">
+                <h3 class="our-team-name">Mark Guerrero</h3>
+                <p class="our-team-text">Product Designer</p>
+              </div>
             </li>
             <li class="our-team-element">
               <img
@@ -117,8 +128,10 @@
                 height="260"
                 alt="Foto Tom Ford"
               />
-              <h3 class="our-team-name">Tom Ford</h3>
-              <p class="our-team-text">Frontend Developer</p>
+              <div class="our-features-block">
+                <h3 class="our-team-name">Tom Ford</h3>
+                <p class="our-team-text">Frontend Developer</p>
+              </div>
             </li>
             <li class="our-team-element">
               <img
@@ -128,8 +141,10 @@
                 height="260"
                 alt="Foto Camila Garcia"
               />
-              <h3 class="our-team-name">Camila Garcia</h3>
-              <p class="our-team-text">Marketing</p>
+              <div class="our-features-block">
+                <h3 class="our-team-name">Camila Garcia</h3>
+                <p class="our-team-text">Marketing</p>
+              </div>
             </li>
             <li class="our-team-element">
               <img
@@ -139,13 +154,17 @@
                 height="260"
                 alt="Foto Daniel Wilson"
               />
-              <h3 class="our-team-name">Daniel Wilson</h3>
-              <p class="our-team-text">UI Designer</p>
+              <div class="our-features-block">
+                <h3 class="our-team-name">Daniel Wilson</h3>
+                <p class="our-team-text">UI Designer</p>
+              </div>
             </li>
           </ul>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section">
+        <div class="container">
           <h2 class="our-portfolio-title">Our Portfolio</h2>
           <ul class="our-portfolio-list">
             <li>
@@ -227,10 +246,12 @@
               </div>
             </li>
           </ul>
-        </section>
-      </main>
+        </div>
+      </section>
+    </main>
 
-      <footer class="page-footer">
+    <footer class="page-footer">
+      <div class="container">
         <a class="logo logo--footer" href="./index.html"
           ><span class="logo-accent">Web</span>Studio</a
         >
@@ -238,7 +259,7 @@
           Increase the flow of customers and sales for your business with
           digital marketing &#38; growth solutions.
         </p>
-      </footer>
-    </div>
+      </div>
+    </footer>
   </body>
 </html>
