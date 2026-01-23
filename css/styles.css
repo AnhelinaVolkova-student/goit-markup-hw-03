@@ -59,20 +59,20 @@ main {
 }
 
 /*Header*/
+header{
+    border-bottom: 1px solid #E7E9FC;
+}
+
 header .container{
     display: flex;
-    border-bottom: 1px solid #E7E9FC;
     padding: 0px;
+    align-items: center;
 }
 
 .logo--header {
     color: #2E2F42;
     margin-right: 76px;
     padding: 24px 0;
-}
-
-.navigation{
-    margin-right: 332px;
 }
 
 .navigation-list{
@@ -115,6 +115,10 @@ header .container{
 .navigation-link-studio:active {
     text-decoration: underline;
     color: #404BBF;
+}
+
+.nav-address{
+    margin-left: auto;
 }
 
 .nav-address-link{
@@ -239,11 +243,10 @@ header .container{
     background-color: #FFFFFF;
     border-radius: 0 0 4px 4px;
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
-    padding: 0px 0px 32px;
 }
 
-.our-team-img{
-    margin-bottom: 32px;
+.our-team-block{
+    padding: 32px 16px;
 }
 
 .our-team-name {
@@ -315,6 +318,7 @@ header .container{
 .logo--footer {
     color: #F4F4FD;
     margin-bottom: 16px;
+    padding: 0px;
 }
 
 .page-footer-text{
