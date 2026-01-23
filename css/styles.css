@@ -11,9 +11,81 @@ body{
 
 ul{
     list-style: none;
+    margin: 0 0 0 0;
+    padding-left: 0px;
+}
+
+h1, h2, h3, p{
+    margin: 0 0 0 0;
+}
+
+img {
+    display: block;
+}
+
+.container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
+
+.section{
+    padding-top: 120px;
+    padding-bottom: 120px;
+    margin: 0;
+}
+
+/*Logo*/
+.logo {
+    display: inline-block;
+    text-transform: uppercase;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.167;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    padding: 1.5px 0px;
+}
+
+.logo-accent {
+    color: #4D5AE5;
 }
 
 /*Header*/
+header{
+    display: flex;
+    border-bottom: 1px solid #E7E9FC;
+    padding-top: 24px;
+    padding-bottom: 25.5px;
+}
+
+.logo--header {
+    color: #2E2F42;
+    margin-right: 76px;
+}
+
+.navigation{
+    margin-right: 332px;
+}
+
+.navigation-list{
+    display: flex;
+    gap: 40px;
+}
+
+.nav-address-list{
+    display: flex; 
+    gap: 40px;
+}
+
 .navigation-link, .navigation-link-studio{
     color: #2E2F42;
     font-weight: 500;
@@ -21,6 +93,7 @@ ul{
     line-height: 1.5;
     letter-spacing: 0.02em;
     text-decoration: none;
+    display: block;
 }
 
 .navigation-link:hover {
@@ -52,6 +125,8 @@ ul{
     line-height: 1.5;
     letter-spacing: 0.02em;
     text-decoration: none;
+    white-space: nowrap;
+    display: block;
 }
 
 .nav-address-link:hover{
@@ -63,7 +138,7 @@ ul{
 }
 
 /*Main page*/
-.main-page{
+.section:first-of-type{
     background-color: #2E2F42;
 }
 
@@ -74,6 +149,10 @@ ul{
     text-align: center;
     line-height: 1.07;
     letter-spacing: 0.02em;
+    margin-bottom: 48px;
+    margin-top: 68px;
+    margin-left: 316px;
+    margin-right: 316px;
 }
 
 .main-page-button{
@@ -85,6 +164,11 @@ ul{
     line-height: 1.5;
     letter-spacing: 0.04em;
     font-weight: 500;
+    border-radius: 4px;
+    padding: 16px 32px;
+    margin-left: 480px;
+    margin-bottom: 68px;
+    border: 0px;
 }
 
 .main-page-button:hover{
@@ -96,11 +180,23 @@ ul{
 }
 
 /*Our Features*/
-.our-features-title{
-    font-size: 36px;
-    font-weight: bold;
-    line-height: 1.11;
-    letter-spacing: 0.02em;
+.visually-hidden{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.our-features-list{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
 }
 
 .our-features-main-text{
@@ -108,6 +204,8 @@ ul{
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
+    margin-bottom: 8px;
+    text-align: left;
 }
 
 .our-features-text{
@@ -116,11 +214,46 @@ ul{
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: 0.02em;
+    text-align: left;
 }
 
 /*Our Team*/
-.our-team{
+.section:nth-of-type(3){
     background-color: #F4F4FD;
+}
+
+.our-team-title {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.11;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+.our-team-list{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.our-team-element {
+    background-color: #FFFFFF;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+    padding: 0px 0px 32px;
+}
+
+.our-team-img{
+    margin-bottom: 32px;
+}
+
+.our-team-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: center;
+    margin-bottom: 8px;
 }
 
 .our-team-text{
@@ -132,26 +265,6 @@ ul{
     text-align: center;
 }
 
-.our-team-title{
-    font-size: 36px;
-    font-weight: bold;
-    line-height: 1.11;
-    letter-spacing: 0.02em;
-    text-align: center;
-}
-
-.our-team-element{
-    background-color: #FFFFFF;
-}
-
-.our-team-name{
-    font-weight: 500;
-    font-size: 20px;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
-    text-align: center;
-}
-
 /*Our Portfolio*/
 .our-portfolio-title{
     font-size: 36px;
@@ -159,6 +272,22 @@ ul{
     line-height: 1.11;
     letter-spacing: 0.02em;
     text-align: center;
+    margin-bottom: 72px;
+}
+
+.our-portfolio-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 48px;
+}
+
+.our-portfolio-block{
+    border-bottom: 1px solid #E7E9FC;
+    border-left: 1px solid #E7E9FC;
+    border-right: 1px solid #E7E9FC;
+    padding: 32px 16px;
 }
 
 .our-portfolio-name{
@@ -166,6 +295,7 @@ ul{
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
+    margin-bottom: 8px;
 }
 
 .our-portfolio-text{
@@ -179,6 +309,13 @@ ul{
 /*Footer*/
 .page-footer{
     background-color: #2E2F42;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.logo--footer {
+    color: #F4F4FD;
+    margin-bottom: 16px;
 }
 
 .page-footer-text{
@@ -187,33 +324,5 @@ ul{
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: 0.02em;
-}
-
-/*Logo*/
-.footer-logo{
-    color: #F4F4FD;
-    text-transform: uppercase;
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    font-size: 18px;
-    letter-spacing: 0.03em;
-    text-decoration: none;
-    line-height: 1.167;
-}
-
-.logo{
-    text-transform: uppercase;
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    font-size: 18px;
-    line-height: 1.167;
-    letter-spacing: 0.03em;
-    text-decoration: none;
-    color: #2E2F42;
-}
-
-.logo-web{
-    color: #4D5AE5;
-    text-decoration: none;
-    line-height: 1.167;
+    max-width: 264px;
 }
