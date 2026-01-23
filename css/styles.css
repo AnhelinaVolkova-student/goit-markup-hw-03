@@ -65,7 +65,6 @@ header{
 
 header .container{
     display: flex;
-    padding: 0px;
     align-items: center;
 }
 
